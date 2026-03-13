@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coaching Elevate | modern animations & chat</title>
+    <!-- Font Awesome 6 (free) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Font Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- navigation with theme toggle -->
+    <nav class="navbar">
+        <div class="logo">coach<span style="color:var(--accent-secondary);">.</span>up</div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Programs</a>
+            <a href="#">Success</a>
+            <a href="#">Contact</a>
+            <!-- dark/light toggle button -->
+            <div class="theme-toggle" id="themeToggle">
+                <i class="fas fa-sun"></i>
+                <span style="pointer-events: none;">🌓</span>
+                <i class="fas fa-moon"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- hero section with animation -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Unlock your<br>potential with us</h1>
+                <p>Personal coaching that blends mindset & strategy. join a community that grows together.</p>
+                <a href="#" class="btn">Start your journey →</a>
+            </div>
+            <div class="hero-image">
+                <i class="fas fa-chalkboard-teacher"></i>
+            </div>
+        </section>
+
+        <!-- services / cards with staggered animation -->
+        <h2 class="section-title">what we <span>offer</span></h2>
+        <div class="cards">
+            <div class="card">
+                <i class="fas fa-brain"></i>
+                <h3>mindset</h3>
+                <p>break limiting beliefs & build resilience.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-chart-line"></i>
+                <h3>strategy</h3>
+                <p>data driven action plans for your goals.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-users"></i>
+                <h3>community</h3>
+                <p>group sessions & 24/7 peer support.</p>
+            </div>
+        </div>
+
+        <!-- extra section with fade scroll (about) -->
+        <section class="fade-scroll" style="margin: 6rem 0; text-align: center;">
+            <h2 class="section-title">why <span>coaching</span> works</h2>
+            <div style="max-width: 700px; margin: 0 auto; background: var(--card-bg); backdrop-filter: blur(8px); padding: 3rem; border-radius: 40px; box-shadow: var(--shadow);">
+                <i class="fas fa-quote-right" style="font-size: 3rem; color: var(--accent); opacity: 0.5; margin-bottom: 1rem;"></i>
+                <p style="font-size: 1.3rem; color: var(--text-secondary);">"Our neuroscience-backed methods rewire patterns for lasting change. over 500+ success stories."</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- footer -->
+    <footer class="footer">
+        <p>© 2025 coach.up — elevate daily.</p>
+        <div style="margin-top: 1.5rem; display: flex; gap: 1.5rem; justify-content: center; font-size: 1.5rem; color: var(--accent);">
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-linkedin"></i>
+            <i class="fab fa-youtube"></i>
+        </div>
+    </footer>
+
+    <!-- floating chat widget -->
+    <div class="chat-widget">
+        <div class="chat-toggle" id="chatToggleBtn">
+            <i class="fas fa-comment-dots"></i>
+        </div>
+        <div class="chat-box" id="chatBox">
+            <div class="chat-header">
+                <span><i class="fas fa-robot" style="margin-right: 0.5rem;"></i>Coach Assistant</span>
+                <i class="fas fa-times" id="closeChat"></i>
+            </div>
+            <div class="chat-msgs" id="chatMessages">
+                <div class="message incoming">👋 Hi! ready to level up? ask me anything.</div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="chatInput" placeholder="type a message...">
+                <button id="sendMsgBtn"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
